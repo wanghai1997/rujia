@@ -1,0 +1,12 @@
+# 请在此文件中添加微信公众号文章URL，每行一个
+# 例如：
+https://mp.weixin.qq.com/s/2djSi2NZ9Nj_-W_W2qAWIA
+https://mp.weixin.qq.com/s/2djSi2NZ9Nj_-W_W2qAWIA
+https://mp.weixin.qq.com/s/_24ur0YAX5UObUiwHVju8Q
+https://mp.weixin.qq.com/s/9TaV1OvV44tHQvqMO3e8Gg
+https://mp.weixin.qq.com/s/77tLPdfNAXg3-Wzn9WArpw
+https://mp.weixin.qq.com/s/fARZAagZ7OEM7PCMyx3oUg
+
+# 实际URL从专辑页面获取：
+# 1. 打开专辑：https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzA3MzI4MjgzMw==&action=getalbum&album_id=2651617853
+# 2. 右键点击每篇文章 -> 复制链接地址
